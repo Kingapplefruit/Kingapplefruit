@@ -18,7 +18,7 @@
 
 - **Research Focus:** Leading a 4-member undergraduate research team developing a Quantum Reservoir Computing (QRC) surrogate for tokamak plasma turbulence forecasting, benchmarked against classical/deep models and executed on **IBM's 156-qubit Heron r2 (`ibm_fez`)** processor.
 - **Engineering Focus:** Designing data-contract-enforced ML pipelines, multi-tenant RAG systems (`FastAPI`, `PostgreSQL/pgvector`, `Celery/Redis`), and zero-dependency backend architectures.
-- **Academic Standing:** B.Tech in Artificial Intelligence & Data Science (Honours in Data Engineering), K. J. Somaiya College of Engineering (`8.531 CGPA`, Top 2.3% APAC — Ericsson Edge Academia 2.0).
+- **Academic Standing:** B.Tech in Artificial Intelligence & Data Science (Honours in Data Engineering), K. J. Somaiya College of Engineering, Top 2.3% APAC — Ericsson Edge Academia 2.0.
 
 ---
 
