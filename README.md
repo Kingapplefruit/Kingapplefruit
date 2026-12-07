@@ -8,7 +8,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vedansh-shetty/)
 [![IEEE DataPort](https://img.shields.io/badge/IEEE_DataPort-00629B?style=for-the-badge&logo=ieee&logoColor=white)](https://ieee-dataport.org/documents/nuclear-fusion-gene-cbc-itg-nonlinear-turbulence-tokamak-plasma-time-series-dataset)
-[![Email](https://img.shields.io/badge/Email-vedanshshetty%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vedanshshetty@gmail.com)
 
 </div>
 
